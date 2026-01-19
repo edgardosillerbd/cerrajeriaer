@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerrajería ER | Servicio Profesional</title>
+
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- ICONOS -->
+   <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <!-- Scroll suave -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        section {
+            padding-top: 100px;
+            padding-bottom: 100px;
+            min-height: 80vh;
+        }
+        h1 { margin-bottom: 20px; }
+        h2 { width: 80%; margin: auto; line-height: 1.7; }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="logo.png" class="logo" alt="Logo">
+            <span class="brand-text">Cerrajería ER</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#acerca">Acerca de</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- INICIO -->
+     <span id="visitas"></span>
+
+    <section id="inicio">
+        <h1 style="text-align:center;">¿Quiénes Somos?</h1>
+
+        <h2 style="font-weight: normal;">
+            Cerrajería ER es una empresa especializada en soluciones de seguridad para hogares, negocios y vehículos.
+            Contamos con un equipo de técnicos certificados, equipados con herramientas avanzadas para garantizar un
+            servicio rápido, seguro y profesional.  
+            <br><br>
+            Nuestro compromiso es brindar atención inmediata, precios justos y resultados confiables. Nos destacamos
+            por ser una cerrajería disponible las 24 horas, todos los días del año, lista para asistirte cuando más lo necesitas.
+        </h2>
+
+        <h1 style="text-align:center; margin-top:60px;">Servicios Destacados</h1>
+
+        <div style="display:flex; justify-content:center; gap:30px; margin-top:30px; flex-wrap:wrap;">
+            
+          <!-- Tarjeta 1 -->
+<div style="width:280px; background:#f8f9fa; padding:20px; border-radius:15px; 
+            box-shadow:0 4px 10px rgba(0,0,0,0.2); text-align:center;">
+    <i class="fa-solid fa-lock" style="font-size:50px; color:#a30101;"></i>
+    <h2>Cerraduras Inteligentes</h2>
+    <p>Instalación, programación y mantenimiento de cerraduras inteligentes modernas y seguras.</p> 
+</div>
+
+
+            <!-- Tarjeta 2 -->
+            <div style="width:280px; background:#f8f9fa; padding:20px; border-radius:15px; 
+                        box-shadow:0 4px 10px rgba(0,0,0,0.2); text-align:center;">
+                <i class="fa-solid fa-door-closed" style="font-size:50px; color:#995700;"></i>
+
+                <h2>Cerraduras de Seguridad</h2>
+                <p>Instalamos cerraduras reforzadas, digitales, multipunto y de alta seguridad.</p>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div style="width:280px; background:#f8f9fa; padding:20px; border-radius:15px; 
+                        box-shadow:0 4px 10px rgba(0,0,0,0.2); text-align:center;">
+                <i class="fa-solid fa-car" style="font-size:50px; color:#009ffc;"></i>
+                <h2>Apertura de Autos</h2>
+                <p>Servicio profesional para abrir cualquier vehículo sin causar daños.</p>
+            </div>
+
+            <!-- Tarjeta 4 -->
+            <div style="width:280px; background:#f8f9fa; padding:20px; border-radius:15px; 
+                        box-shadow:0 4px 10px rgba(0,0,0,0.2); text-align:center;">
+                <i class="fa-solid fa-book" style="font-size:50px; color:#00801c;"></i>
+                <h2>Facturamos</h2>
+                <p>“Emitimos factura por todos nuestros servicios.”</p>
+            </div>
+        </div>
+    </section>
+<!-- GALERÍA -->
+<section id="galeria">
+
+    <h1 style="text-align:center;">Galería de Trabajos</h1>
+
+    <h2 style="font-weight:normal;">
+        Aquí podrás ver imágenes y videos reales de nuestros trabajos diarios.  
+        Aperturas, cambios de cerraduras, instalaciones, reparaciones y más.  
+        Actualizamos esta sección constantemente para mostrar la calidad de nuestro servicio.
+    </h2>
+
+    <!-- TÍTULOS -->
+    <div style="
+        display:flex;
+        justify-content:space-between;
+        width:60%;
+        margin:50px auto 0 auto;
+    ">
+        <h1>Fotos</h1>
+        <h1>Vídeos</h1>
+    </div>
+
+    <!-- CONTENEDOR DE AMBOS CARRUSELES -->
+    <div class="carruseles-doble">
+
+        <!-- CARRUSEL FOTOS -->
+        <div class="carousel-wrapper">
+            <div class="carousel">
+
+                <!-- FOTOS -->
+                <img src="imagenuno.jpg" class="slide active" alt="Imagen 1">
+                <img src="imagendos.jpg" class="slide" alt="Imagen 2">
+                <img src="imagentres.jpg" class="slide" alt="Imagen 3">
+                <img src="imagencuatro.jpg" class="slide" alt="Imagen 4">
+                <img src="imagencinco.jpg" class="slide" alt="Imagen 5">
+                <img src="imagenseis.jpeg" class="slide" alt="Imagen 6">
+                <img src="imagensiete.jpeg" class="slide" alt="Imagen 7">
+                <img src="imagenocho.jpeg" class="slide" alt="Imagen 8">
+                <img src="imagennueve.jpeg" class="slide" alt="Imagen 9">
+                <img src="imagendiez.jpeg" class="slide" alt="Imagen 10">
+                <img src="imagenonce.jpeg" class="slide" alt="Imagen 11">
+                <img src="imagendoce.jpeg" class="slide" alt="Imagen 12">
+                <img src="imagentrece.jpeg" class="slide" alt="Imagen 13">
+                <img src="imagencatorce.jpeg" class="slide" alt="Imagen 14">
+                <img src="imagenquince.jpeg" class="slide" alt="Imagen 15">
+                <img src="imagendieciseis.jpeg" class="slide" alt="Imagen 16">
+                <img src="imagendiecisiete.jpeg" class="slide" alt="Imagen 17">
+                <img src="imagendieciocho.jpeg" class="slide" alt="Imagen 18">
+                <img src="imagendiecinueve.jpeg" class="slide" alt="Imagen 19">
+                <img src="imagenveinte.jpeg" class="slide" alt="Imagen 20">
+                <img src="imagenveinteuno.jpeg" class="slide" alt="Imagen 21">
+                <img src="imagenveinteydos.jpeg" class="slide" alt="Imagen 22">
+
+
+
+            </div>
+
+            <button class="btn-prev">❮</button>
+            <button class="btn-next">❯</button>
+        </div>
+
+        <div class="carousel-wrapper">
+    <div class="carousel">
+
+        <video class="slide active" src="videouno.mp4" muted controls></video>
+        <video class="slide" src="videodos.mp4" muted controls></video>
+        <video class="slide" src="videotres.mp4" muted controls></video>
+        <video class="slide" src="videocuatro.mp4" muted controls></video>
+
+    </div>
+
+    <button class="btn-prev">❮</button>
+    <button class="btn-next">❯</button>
+</div>
+
+
+    </div>
+
+</section>
+
+
+    <!-- ACERCA DE -->
+    <section id="acerca">
+        <h1 style="text-align:center;">Acerca de Nosotros</h1>
+
+        <h2 style="font-weight:normal;">
+            Cerrajería ER nace con la misión de ofrecer un servicio confiable, rápido y profesional a precios
+            justos.  
+            <br><br>
+            Nuestros técnicos cuentan con capacitación constante en nuevas tecnologías de seguridad y herramientas
+            modernas para asegurar resultados impecables en cualquier tipo de cerradura: tradicionales, de alta
+            seguridad, electrónicas, automotrices y más.  
+            <br><br>
+            Nuestro objetivo principal es garantizar tu seguridad y tranquilidad.
+        </h2>
+
+        <h1 style="text-align:center; margin-top:40px;">Ventajas de Elegirnos</h1>
+
+        <div style="width:80%; margin:auto; margin-top:20px; font-size:18px; line-height:1.8;">
+            <ul style="list-style:none;">
+                <li>✔ Técnicos certificados y verificados</li>
+                <li>✔ 24 horas disponibles</li>
+                <li>✔ Llegada en minutos</li>
+                <li>✔ Servicios garantizados</li>
+                <li>✔ Precios claros, sin sorpresas</li>
+            </ul>
+        </div>
+    </section>
+
+  <!-- CONTACTO -->
+<section id="contacto" style="
+    padding: 40px 20px;
+    text-align: center;
+    background: #f4f4f4;
+    border-radius: 12px;
+    margin: 40px 20px;
+">
+
+    <h1 style="margin-bottom: 20px;">Contáctanos por WhatsApp</h1>
+
+    <p style="font-size: 1.2rem; margin-bottom: 25px; line-height: 1.6;">
+        ¿Necesitas un cerrajero urgente?  
+        Te atendemos de inmediato por WhatsApp las 24 horas.  
+        ¡Respuestas rápidas y atención profesional!
+    </p>
+
+    <!-- Tarjeta WhatsApp -->
+    <div style="
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 30px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        margin-bottom: 40px;
+    ">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+             alt="WhatsApp"
+             style="width: 80px; margin-bottom: 20px;">
+
+        <a href="https://wa.me/523311042731?text=Hola,+necesito+un+cerrajero+urgente"
+           target="_blank"
+           style="
+               background-color: #25D366;
+               color: white;
+               padding: 15px 30px;
+               font-size: 1.3rem;
+               border-radius: 10px;
+               text-decoration: none;
+               display: inline-flex;
+               align-items: center;
+               gap: 10px;
+               box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+               transition: 0.3s;
+           "
+           onmouseover="this.style.transform='scale(1.05)'"
+           onmouseout="this.style.transform='scale(1)'">
+           <i class="fa-brands fa-whatsapp" style="font-size: 1.6rem;"></i>
+           Enviar mensaje
+        </a>
+    </div>
+
+
+    <!-- Tarjeta Facebook -->
+    <div style="
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 30px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    ">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" 
+             alt="Facebook"
+             style="width: 80px; margin-bottom: 20px;">
+
+        <a href="https://www.facebook.com/share/19sTkEJxvK/"
+           target="_blank"
+           style="
+               background-color: #1877F2;
+               color: white;
+               padding: 15px 30px;
+               font-size: 1.3rem;
+               border-radius: 10px;
+               text-decoration: none;
+               display: inline-flex;
+               align-items: center;
+               gap: 10px;
+               box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+               transition: 0.3s;
+           "
+           onmouseover="this.style.transform='scale(1.05)'"
+           onmouseout="this.style.transform='scale(1)'">
+           <i class="fa-brands fa-facebook" style="font-size: 1.6rem;"></i>
+           Ver página
+        </a>
+    </div>
+
+</section>
+
+
+
+
+ <!-- BOTÓN WHATSAPP -->
+<a href="https://wa.me/523311042731?text=Hola,+necesito+un+cerrajero"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="whatsapp-btn-fixed"
+   aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- BOTÓN FACEBOOK -->
+<a href="https://www.facebook.com/share/19sTkEJxvK/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="facebook-btn-fixed"
+   aria-label="Facebook">
+    <i class="fa-brands fa-facebook-f"></i>
+</a>
+
+
+<!-- BOTÓN WHATSAPP -->
+<a href="https://wa.me/523311042731?text=Hola,+necesito+un+cerrajero"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contactar por WhatsApp"
+   style="
+        position: fixed;
+        width: 65px;
+        height: 65px;
+        bottom: 25px;
+        right: 25px;
+        background-color: #25D366;
+        border-radius: 50%;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+        z-index: 1000;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-decoration: none;">
+        
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+        width="32"
+        height="32"
+        alt="WhatsApp"
+        style="display:block;">
+</a>
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2025 Cerrajería ER — Todos los derechos reservados</p>
+</footer>
+
+<!-- SCRIPT ORIGINAL -->
+<script src="index.js"></script>
+<span id="visitas"></span>
+
+<script>
+  fetch('https://dbcerrajeriaer.netlify.app/.netlify/functions/contador')
+    .then(res => res.json())
+    .catch(err => console.error(err));
+</script>
+
+
+</body>
+</html>
